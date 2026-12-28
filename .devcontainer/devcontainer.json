@@ -1,6 +1,6 @@
 {
   "name": "GitHub Actions (TypeScript)",
-  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
   "postCreateCommand": "npm install",
   "customizations": {
     "codespaces": {
@@ -10,7 +10,6 @@
       "extensions": [
         "bierner.markdown-preview-github-styles",
         "davidanson.vscode-markdownlint",
-        "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
         "github.copilot",
         "github.copilot-chat",
@@ -18,7 +17,6 @@
         "github.vscode-pull-request-github",
         "me-dutour-mathieu.vscode-github-actions",
         "redhat.vscode-yaml",
-        "rvest.vs-code-prettier-eslint",
         "yzhang.markdown-all-in-one"
       ],
       "settings": {
@@ -27,7 +25,8 @@
         "editor.formatOnSave": true,
         "markdown.extension.list.indentationSize": "adaptive",
         "markdown.extension.italic.indicator": "_",
-        "markdown.extension.orderedList.marker": "one"
+        "markdown.extension.orderedList.marker": "one",
+        "shellformat.flag": "-i 4 -ci"
       }
     }
   },

@@ -1,0 +1,16 @@
+name: PR Metadata
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, edited, synchronize, reopened, labeled, unlabeled]
+  # Lets the check be required: the job skips (passes) in the merge queue.
+  merge_group:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  pr-metadata:
+    uses: mirurobotics/workflows/.github/workflows/pr-metadata.yml@9f2dcbb6d2dd42cf188222286c66fdb19f7e3f41
